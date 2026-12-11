@@ -1,0 +1,6 @@
+{
+  "name": "Smart Kassir — POS va Do'kon Boshqaruv Tizimi",
+  "description": "Kichik do'konlar va savdo nuqtalari uchun mahsulotlar, kassir oynasi, ombor qoldiqlari, xarajatlar va hisobotlarni boshqaruvchi professional POS tizimi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
